@@ -1,0 +1,8 @@
+{
+  "name": "FitAI Pro - Calorie & Workout Ecosystem",
+  "description": "A comprehensive fitness and nutrition tracker featuring AI-powered food recognition, personalized workout plans, restaurant menus, and deep performance analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
